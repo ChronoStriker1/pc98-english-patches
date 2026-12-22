@@ -15,6 +15,14 @@ Kogado, 1994.
 
 - Skips the check for the original floppy and starts by itself.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Settings, title, pilot and scenario select, briefing, unit and weapon screens, and a tactical battle.
+- Saved, restarted and loaded the save.
+- The campaign was not finished.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Power Dolls 2.hdi` from `Power Dolls 2 [HD].zip`.

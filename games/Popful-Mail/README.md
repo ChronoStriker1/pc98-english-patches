@@ -19,6 +19,14 @@ Falcom, 1991/1992.
 - Arrow keys move, Z jumps, Space attacks, and F1 or Esc opens the menu.
 - Questions start on No. Press Up, then Space or Z, for Yes.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Startup menu, opening, in-game menus and the first stage.
+- Saved, restarted and loaded the save.
+- Later stages and the ending were not played.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Popful Mail.hdi` from `Popful Mail [HD].zip`.

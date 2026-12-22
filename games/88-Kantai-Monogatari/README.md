@@ -20,6 +20,14 @@ Japanese title: 88 Kantai Monogatari. Tokuma Shoten / Micro Vision, 1995.
 - Some value boxes cover the ends of their labels, and some long names reach past the edge of their list.
 - The new lettering uses Fira Sans and Noto Serif Display, under the SIL Open Font License.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Opening, title, setup, and the Strategy, Information and Shipyard screens.
+- Saved, restarted and loaded the save.
+- No battle or campaign was played through. The ending pictures were only checked in test copies.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `88 Kantai Monogatari.hdi` from `88 Kantai Monogatari [HD].zip`.

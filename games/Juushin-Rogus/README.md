@@ -15,6 +15,14 @@ Random House / C.MOS, 1987.
 
 - Loads a driver that the original hard-disk image leaves out. This restores the battle backgrounds and terrain radar.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Title, introduction, load menu, strategy map, mission messages and an action battle.
+- Saved, restarted and loaded the save.
+- Later missions and the ending were not played.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Juushin Rogus.hdi` from `Juushin Rogus [HD].zip`.

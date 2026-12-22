@@ -20,6 +20,14 @@ Japanese title: Air Management 2 - Koukuuou o Mezase. Koei, 1993.
 - Skips the floppy check and restores a line that the original ending leaves out.
 - Choose "400-line analog color display" for a normal color screen.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Opening, new games, routes, slots, aircraft, businesses, campaigns, reports and user disk menus. More than 300 messages were also collected from the demonstration mode in all five scenarios.
+- Saved, restarted and loaded the save.
+- The victory, defeat and ending screens were reached by changing the program for the test. Some rare messages were checked only as text, and writing a user floppy was not tested.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Air Management 2 - Koukuuou o Mezase.hdi` from `Air Management 2 - Koukuuou o Mezase [HD].zip`.

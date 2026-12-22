@@ -17,7 +17,15 @@ Westwood / SSI. Japanese version by Capcom, 1993.
 
 - This translates the Japanese text. It is not the script of the American MS-DOS version, so wording and some hints differ.
 - Works with saves from the Japanese version.
-- Importing a party from the first game was not tested.
+- Importing a party from the first game was not tested with a real save.
+
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Introduction, character creation, forest, catacombs, temple, conversations, combat, spells, resting, inventory, the final fight, ending and credits. All 122 story texts were shown in the game.
+- Saved, restarted and loaded the save.
+- Later scenes were reached by moving the party there directly.
 
 ## Apply the patch
 

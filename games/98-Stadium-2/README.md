@@ -19,6 +19,14 @@ Japanese title: 98 Stadium 2. Nihon Softec.
 - Needs a mouse for the title, story and editor.
 - In a match, arrow keys move, X confirms and Z cancels. Hold F1 for the menu.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Title, exhibition setup, lineup, match, match menus, scoreboard, editor, the story opening, all four story matches and the ending.
+- Saved, restarted and loaded the save.
+- Later story parts were reached with test shortcuts.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `98 Stadium 2.hdi` from `98 Stadium 2 [HD].zip`.

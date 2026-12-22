@@ -11,6 +11,14 @@ Nihon Create, 1993.
 - All dialogue and narration, menus, saving, opening, ending and credits.
 - The title subtitle. Name entry now has an English keyboard.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Setup menu, name entry, opening, title, and the start of chapter 1 with its menus and dialogue.
+- Saved, restarted and loaded the save.
+- Later chapters were not played.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `3x3 Eyes - Sanjiyan Henjou.hdi` from `3x3 Eyes - Sanjiyan Henjou [HD].zip`.

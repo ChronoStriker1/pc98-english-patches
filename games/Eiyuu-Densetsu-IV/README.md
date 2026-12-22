@@ -20,6 +20,14 @@ Japanese title: Eiyuu Densetsu IV - Akai Shizuku. Falcom, 1996.
 - Works with saves from the Japanese version.
 - The letter puzzle was rebuilt so that it can be solved in English.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Opening, title, the whole prologue, a full battle, magic, items, shops, inn, guilds, world map, ending and credits. Every line was read back from the finished disk and fits its message box.
+- Saved, restarted and loaded the save.
+- Later scenes and the shops were started directly.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `The Legend of Heroes (Eiyuu Densetsu) IV - Akai Shizuku (FD version).hdi` from `The Legend of Heroes (Eiyuu Densetsu) IV - Akai Shizuku (FD version) [HD].zip`.

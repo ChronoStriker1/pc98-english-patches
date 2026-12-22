@@ -18,6 +18,14 @@ Nihon Softec.
 - Starts without the separate boot floppy. The patch adds the missing program and skips the floppy check.
 - Arrow keys move, X confirms and Z cancels. Hold F1 in a match for the menu.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Title, exhibition setup, lineup, match menus, scoreboard, cut-scenes, free batting, a complete home run derby, watch mode, the opening games of a tournament and the parameter editor.
+- Saved, restarted and loaded the save.
+- No full match was played by hand, and no tournament was finished.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `98 Stadium.hdi` from `98 Stadium [HD].zip`.

@@ -15,6 +15,14 @@ Falcom, 1995.
 
 - Made for the FD version, installed as a hard-disk image. It does not fit the CD version.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Startup menus, prologue, title, character creation, training grounds, the first level, and the ending and credits, which were started directly.
+- Saved, restarted and loaded the save.
+- Later levels were not played.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Revival Xanadu (FD version).hdi` from `Revival Xanadu (FD version) [HD].zip`.

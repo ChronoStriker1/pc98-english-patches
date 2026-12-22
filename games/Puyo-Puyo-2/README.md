@@ -14,7 +14,15 @@ Compile.
 ## Good to know
 
 - The title logo stays in Japanese.
-- Adds an empty score file so that options and high scores can be saved on a setup that cannot create files.
+- **Extra change:** the patch adds one file, `SCORE.DAT`, with the default options and high scores. It is there for Relay98, my own private setup for running these games, and is not part of the translation. The original game creates this file itself the first time it runs, and the options screen looks the same either way. If something odd happens on your PC-98 or emulator, this might be why, so please [open an issue](https://github.com/ChronoStriker1/pc98-english-patches/issues).
+
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Title, mode select, opponent select, biographies, a match, pause, rule and level select, Edit Mode, tutorials, high scores and options.
+- Changed options were still there after a restart.
+- The tower was not finished. The real ending was not reached.
 
 ## Apply the patch
 

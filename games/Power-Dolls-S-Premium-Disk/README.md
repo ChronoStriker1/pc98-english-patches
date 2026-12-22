@@ -11,6 +11,12 @@ Kogado, 1994.
 - All eight character biographies, stat cards and preview slides.
 - Menus, the music player and the two documents on the disk.
 
+## Testing
+
+This disk has no game to play through. Testing was done in the NP2kai emulator.
+
+- Checked: Settings, title menu, music player, all five preview slides, and all eight pilot cards and biographies.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Power Dolls S-Premium Disk.hdi` from `Power Dolls S-Premium Disk [HD].zip`.

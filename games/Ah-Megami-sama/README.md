@@ -19,6 +19,14 @@ Japanese title: Ah! Megami-sama!. Banpresto, 1993.
 - Saves from the Japanese version do not load correctly. The five saves already on the image do.
 - The orange disk button beside the text opens the save window.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Opening, prologue, title, dialogue, choices, both chases, the Belldandy and Skuld battles, the ending, the credits and every system window.
+- Saved, restarted and loaded the save.
+- Many later scenes were reached with edited saves.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Ah! Megami-sama!.hdi` from `Ah! Megami-sama! [HD].zip`.

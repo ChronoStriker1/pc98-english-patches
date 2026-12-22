@@ -11,6 +11,14 @@ Compile, 1993.
 - All three scenarios: Arle, Rulue and Schezo.
 - Cutscenes, menus, shops, enemies, items and the scenario selection.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Title, scenario select, all three openings, exploration, maps, menus, conversations and combat.
+- Saved, restarted and loaded the save.
+- None of the three scenarios was finished.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Madou Monogatari A.R.S.hdi` from `Madou Monogatari A.R.S [HD].zip`.

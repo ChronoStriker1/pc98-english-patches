@@ -67,10 +67,12 @@ Most patches are IPS. The two 20 MB games use BPS because IPS cannot reach past 
 ## What to expect
 
 - The translations were made with AI tools. Expect some mistakes in wording and in the reading of names.
-- They were tested in NP2kai. Most games were not played from start to finish, and testing on real PC-98 computers is very limited.
+- **Testing is not complete.** No game has been played from start to finish. The main screens, the early parts of each game and, for most games, saving and loading were checked in the NP2kai emulator. Later scenes were often opened directly or not seen at all. Testing on real PC-98 computers is very limited. Each page lists what was checked.
 - Some patches also fix the original hard-disk image, for example by skipping a check for a floppy that the image does not have. Each page lists these changes.
+- Puyo Puyo 2 and Vain Dream II each have one small extra change made for Relay98, my own private setup for running these games. You do not need Relay98 to play. The changes should be harmless on a real PC-98 or an emulator, and their pages explain them.
+- The aim is for every patch to work on an original PC-98 as well as in an emulator. If a game does something odd on yours, please report it so it can be looked at.
 
-To report a problem, open an issue with the game, a screenshot and what you did just before it.
+To report a problem, open an issue with the game, the PC-98 model or emulator you use, a screenshot and what you did just before it.
 
 ## Rights
 

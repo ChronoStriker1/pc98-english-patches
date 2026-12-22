@@ -19,6 +19,14 @@ Japanese title: A Ressha de Ikou III HD. Artdink, 1992.
 - If the game asks for System Disk 1, click once to continue. No floppy is needed.
 - Fixes a memory setup error that stops the original on fast emulators and computers.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Menus and windows, all six new games and the existing save.
+- Saved, restarted and loaded the save.
+- Award, ending, bankruptcy and bullet train screens were reached by changing values in memory. Printing and creating a user floppy were not tested.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `A Ressha de Ikou III HD - Hard Disk Only.hdi` from `A Ressha de Ikou III HD - Hard Disk Only [HD].zip`.

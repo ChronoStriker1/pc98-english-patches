@@ -14,7 +14,14 @@ The first translation in this collection.
 
 - The title keeps its Japanese logo, with an English caption.
 - Space skips the introduction and confirms.
-- Only the start of the game was tested. Some name readings are uncertain.
+- Some name readings are uncertain.
+
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: The start of the game, up to the first stage.
+- Saving, later routes and the ending were not tested.
 
 ## Apply the patch
 

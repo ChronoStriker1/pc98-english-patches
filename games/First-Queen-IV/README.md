@@ -13,6 +13,14 @@ Kure Software Koubou, 1994.
 - All 711 story and event dialogues, the opening, ending and credits.
 - Menus, characters, classes, places, items and spells.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Start menu, first dialogue scenes, Carion Castle, the strategy map, squad and status screens, and the system menus.
+- Saved, restarted and loaded the save.
+- Later chapters and the ending were not played.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `First Queen IV - Barcia Senki.hdi` from `First Queen IV - Barcia Senki [HD].zip`.

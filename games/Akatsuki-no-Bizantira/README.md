@@ -18,6 +18,14 @@ Japanese title: Akatsuki no Bizantira. ASCII, 1994.
 - Arrow keys move, Space confirms and opens the menu, and Esc goes back.
 - Works with saves from the Japanese version.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Every page of the four story scripts and every cutscene line was shown by the game and compared with the translation. Towns, shops, items, battle, Music Hall and credits were also checked.
+- Saved, restarted and loaded the save.
+- Later scenes were started directly.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Akatsuki no Bizantira.hdi` from `Akatsuki no Bizantira [HD].zip`.

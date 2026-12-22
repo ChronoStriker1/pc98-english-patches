@@ -15,6 +15,14 @@ Kogado, 1996.
 
 - Skips the check for the original floppy.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Settings, title, campaign select, and the first mission's briefing, squad, weapons and battle screens.
+- Saved, restarted and loaded the save.
+- Later missions were not played.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `Advanced Power Dolls 2.hdi` from `Advanced Power Dolls 2 [HD].zip`.

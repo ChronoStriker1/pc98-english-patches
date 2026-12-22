@@ -15,7 +15,15 @@ Glodia, 1992.
 
 ## Good to know
 
-- Changes where one startup program keeps its working memory. This was done for a CompactFlash launcher and is not needed on other setups.
+- **Extra change:** one byte in `GLODIA.EXE`, the program that shows the logo at startup, moves its working memory 4 KB lower. It is there for Relay98, my own private setup for running these games, and is not part of the translation. Nothing else in that program uses the new location, and the game itself is not affected. If something odd happens on your PC-98 or emulator, this might be why, so please [open an issue](https://github.com/ChronoStriker1/pc98-english-patches/issues).
+
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Opening, start menu, first dialogue, stage banners, main menu, status and settings.
+- Saved, restarted and loaded the save.
+- Later chapters and the ending were not played.
 
 ## Apply the patch
 

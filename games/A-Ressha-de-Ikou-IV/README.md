@@ -11,6 +11,14 @@ Japanese title: A Ressha de Ikou IV. Artdink, 1993/1994.
 - All windows, menus, reports, advisor messages, trains, buses and companies.
 - The title banner, menu artwork and the four scenario names.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Startup, title, map select, play on the first map, the sidebars, vehicle trading, reports, company, city and bank screens, and advisor messages.
+- Saved, restarted and loaded the save.
+- The other maps and the endings were not played.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `A Ressha de Ikou IV.hdi` from `A Ressha de Ikou IV [HD].zip`.

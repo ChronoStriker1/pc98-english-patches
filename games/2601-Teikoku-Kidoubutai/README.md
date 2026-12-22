@@ -17,6 +17,14 @@ Japanese title: 2601 - Teikoku Kidoubutai no Koubou. Nexus Interact, 1994.
 
 - Fixes a timer fault, a crash in the Ships Sunk list and a black screen after Continue. All three are in the Japanese hard-disk image.
 
+## Testing
+
+This game has not been played from start to finish. Testing was done in the NP2kai emulator.
+
+- Checked: Startup, opening, planning screens, battle map, flight deck, air attack, fleet defence, reports and endings.
+- Saved, restarted and loaded the save. This was done in both phases of the game.
+- Creating a user disk with a real floppy was not tested, and not every ship, aircraft and base record was seen on screen.
+
 ## Apply the patch
 
 1. Start with an untouched copy of `2601 - Teikoku Kidoubutai no Koubou.hdi` from `2601 - Teikoku Kidoubutai no Koubou [HD].zip`.
