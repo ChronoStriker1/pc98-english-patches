@@ -10,48 +10,48 @@ Choose a game for its patch, screenshots and notes.
 
 <table>
 <tr>
-<td width="33%" align="center"><a href="2601-Teikoku-Kidoubutai/"><img src="2601-Teikoku-Kidoubutai/Briefing.png" alt="An operation briefing in English"><br>2601: The Rise and Fall of the Imperial Task Force</a></td>
-<td width="33%" align="center"><a href="3x3-Eyes-Sanjiyan-Henjou/"><img src="3x3-Eyes-Sanjiyan-Henjou/Gameplay.png" alt="A conversation in English"><br>3x3 Eyes: Sanjiyan Henjou</a></td>
-<td width="33%" align="center"><a href="88-Kantai-Monogatari/"><img src="88-Kantai-Monogatari/Shipyard.png" alt="The shipyard in English"><br>88 Fleet Story</a></td>
+<td width="33%" align="center"><a href="games/2601-Teikoku-Kidoubutai/"><img src="games/2601-Teikoku-Kidoubutai/Briefing.png" alt="An operation briefing in English"><br>2601: The Rise and Fall of the Imperial Task Force</a></td>
+<td width="33%" align="center"><a href="games/3x3-Eyes-Sanjiyan-Henjou/"><img src="games/3x3-Eyes-Sanjiyan-Henjou/Gameplay.png" alt="A conversation in English"><br>3x3 Eyes: Sanjiyan Henjou</a></td>
+<td width="33%" align="center"><a href="games/88-Kantai-Monogatari/"><img src="games/88-Kantai-Monogatari/Shipyard.png" alt="The shipyard in English"><br>88 Fleet Story</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="98-Stadium/"><img src="98-Stadium/MatchMenu.png" alt="Match menu in English"><br>98 Stadium</a></td>
-<td width="33%" align="center"><a href="98-Stadium-2/"><img src="98-Stadium-2/Story.png" alt="Story mode dialogue in English"><br>98 Stadium 2: Shoko's Challenge</a></td>
-<td width="33%" align="center"><a href="A-Ressha-de-Ikou-IV/"><img src="A-Ressha-de-Ikou-IV/Menu.png" alt="Title screen and system menu in English"><br>A-Train IV</a></td>
+<td width="33%" align="center"><a href="games/98-Stadium/"><img src="games/98-Stadium/MatchMenu.png" alt="Match menu in English"><br>98 Stadium</a></td>
+<td width="33%" align="center"><a href="games/98-Stadium-2/"><img src="games/98-Stadium-2/Story.png" alt="Story mode dialogue in English"><br>98 Stadium 2: Shoko's Challenge</a></td>
+<td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-IV/"><img src="games/A-Ressha-de-Ikou-IV/Menu.png" alt="Title screen and system menu in English"><br>A-Train IV</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="Eye-of-the-Beholder-II/"><img src="Eye-of-the-Beholder-II/Dialogue.png" alt="A conversation in English"><br>AD&amp;D Eye of the Beholder II: The Legend of Darkmoon</a></td>
-<td width="33%" align="center"><a href="Advanced-Power-Dolls-2/"><img src="Advanced-Power-Dolls-2/Gameplay.png" alt="A tactical battle in English"><br>Advanced Power Dolls 2</a></td>
-<td width="33%" align="center"><a href="Ah-Megami-sama/"><img src="Ah-Megami-sama/Dialogue.png" alt="Dialogue in English"><br>Ah! My Goddess</a></td>
+<td width="33%" align="center"><a href="games/Eye-of-the-Beholder-II/"><img src="games/Eye-of-the-Beholder-II/Dialogue.png" alt="A conversation in English"><br>AD&amp;D Eye of the Beholder II: The Legend of Darkmoon</a></td>
+<td width="33%" align="center"><a href="games/Advanced-Power-Dolls-2/"><img src="games/Advanced-Power-Dolls-2/Gameplay.png" alt="A tactical battle in English"><br>Advanced Power Dolls 2</a></td>
+<td width="33%" align="center"><a href="games/Ah-Megami-sama/"><img src="games/Ah-Megami-sama/Dialogue.png" alt="Dialogue in English"><br>Ah! My Goddess</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="Air-Management-2/"><img src="Air-Management-2/City.png" alt="A city screen in English"><br>Air Management II: Become King of the Skies</a></td>
-<td width="33%" align="center"><a href="Akatsuki-no-Bizantira/"><img src="Akatsuki-no-Bizantira/Shop.png" alt="A shop in English"><br>Bizantira of the Dawn</a></td>
-<td width="33%" align="center"><a href="First-Queen-IV/"><img src="First-Queen-IV/Dialogue.png" alt="Dialogue in English"><br>First Queen IV: Barcia Senki</a></td>
+<td width="33%" align="center"><a href="games/Air-Management-2/"><img src="games/Air-Management-2/City.png" alt="A city screen in English"><br>Air Management II: Become King of the Skies</a></td>
+<td width="33%" align="center"><a href="games/Akatsuki-no-Bizantira/"><img src="games/Akatsuki-no-Bizantira/Shop.png" alt="A shop in English"><br>Bizantira of the Dawn</a></td>
+<td width="33%" align="center"><a href="games/First-Queen-IV/"><img src="games/First-Queen-IV/Dialogue.png" alt="Dialogue in English"><br>First Queen IV: Barcia Senki</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="Juushin-Rogus/"><img src="Juushin-Rogus/Gameplay.png" alt="The command screen in English"><br>Juushin Rogus</a></td>
-<td width="33%" align="center"><a href="Madou-Monogatari-ARS/"><img src="Madou-Monogatari-ARS/Gameplay.png" alt="Dungeon menu in English"><br>Madou Monogatari A.R.S</a></td>
-<td width="33%" align="center"><a href="Popful-Mail/"><img src="Popful-Mail/Menu.png" alt="Game menu in English"><br>Popful Mail</a></td>
+<td width="33%" align="center"><a href="games/Juushin-Rogus/"><img src="games/Juushin-Rogus/Gameplay.png" alt="The command screen in English"><br>Juushin Rogus</a></td>
+<td width="33%" align="center"><a href="games/Madou-Monogatari-ARS/"><img src="games/Madou-Monogatari-ARS/Gameplay.png" alt="Dungeon menu in English"><br>Madou Monogatari A.R.S</a></td>
+<td width="33%" align="center"><a href="games/Popful-Mail/"><img src="games/Popful-Mail/Menu.png" alt="Game menu in English"><br>Popful Mail</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="Power-Dolls/"><img src="Power-Dolls/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls</a></td>
-<td width="33%" align="center"><a href="Power-Dolls-2/"><img src="Power-Dolls-2/Gameplay.png" alt="Battle commands in English"><br>Power Dolls 2</a></td>
-<td width="33%" align="center"><a href="Power-Dolls-2-Dash/"><img src="Power-Dolls-2-Dash/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls 2 Dash</a></td>
+<td width="33%" align="center"><a href="games/Power-Dolls/"><img src="games/Power-Dolls/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls</a></td>
+<td width="33%" align="center"><a href="games/Power-Dolls-2/"><img src="games/Power-Dolls-2/Gameplay.png" alt="Battle commands in English"><br>Power Dolls 2</a></td>
+<td width="33%" align="center"><a href="games/Power-Dolls-2-Dash/"><img src="games/Power-Dolls-2-Dash/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls 2 Dash</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="Power-Dolls-S-Premium-Disk/"><img src="Power-Dolls-S-Premium-Disk/Biography.png" alt="A character biography in English"><br>Power Dolls S-Premium Disk</a></td>
-<td width="33%" align="center"><a href="Puyo-Puyo-2/"><img src="Puyo-Puyo-2/Gameplay.png" alt="Mode selection, a biography, a rule screen and a tutorial in English"><br>Puyo Puyo 2</a></td>
-<td width="33%" align="center"><a href="Revival-Xanadu/"><img src="Revival-Xanadu/Opening.png" alt="Opening story in English"><br>Revival Xanadu</a></td>
+<td width="33%" align="center"><a href="games/Power-Dolls-S-Premium-Disk/"><img src="games/Power-Dolls-S-Premium-Disk/Biography.png" alt="A character biography in English"><br>Power Dolls S-Premium Disk</a></td>
+<td width="33%" align="center"><a href="games/Puyo-Puyo-2/"><img src="games/Puyo-Puyo-2/Gameplay.png" alt="Mode selection, a biography, a rule screen and a tutorial in English"><br>Puyo Puyo 2</a></td>
+<td width="33%" align="center"><a href="games/Revival-Xanadu/"><img src="games/Revival-Xanadu/Opening.png" alt="Opening story in English"><br>Revival Xanadu</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="Revival-Xanadu-II-Remix/"><img src="Revival-Xanadu-II-Remix/Opening.png" alt="Opening story in English"><br>Revival Xanadu II Remix</a></td>
-<td width="33%" align="center"><a href="A-Ressha-de-Ikou-III/"><img src="A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
-<td width="33%" align="center"><a href="Eiyuu-Densetsu-IV/"><img src="Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
+<td width="33%" align="center"><a href="games/Revival-Xanadu-II-Remix/"><img src="games/Revival-Xanadu-II-Remix/Opening.png" alt="Opening story in English"><br>Revival Xanadu II Remix</a></td>
+<td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
+<td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="Totsugeki-Mix/"><img src="Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
-<td width="33%" align="center"><a href="Vain-Dream-II/"><img src="Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
+<td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
+<td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 </tr>
 </table>
 
