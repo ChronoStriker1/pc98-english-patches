@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 38 PC-98 games.
+English translation patches for 40 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -67,11 +67,16 @@ Choose a game for its patch, screenshots and notes.
 <tr>
 <td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 <td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
-<td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
+<td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
+<td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
 <td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
+<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
