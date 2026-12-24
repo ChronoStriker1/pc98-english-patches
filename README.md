@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 40 PC-98 games.
+English translation patches for 47 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -32,10 +32,15 @@ Choose a game for its patch, screenshots and notes.
 <tr>
 <td width="33%" align="center"><a href="games/Air-Management-2/"><img src="games/Air-Management-2/City.png" alt="A city screen in English"><br>Air Management II: Become King of the Skies</a></td>
 <td width="33%" align="center"><a href="games/Alone-in-the-Dark/"><img src="games/Alone-in-the-Dark/Book.png" alt="A book page in English"><br>Alone in the Dark</a></td>
-<td width="33%" align="center"><a href="games/Akatsuki-no-Bizantira/"><img src="games/Akatsuki-no-Bizantira/Shop.png" alt="A shop in English"><br>Bizantira of the Dawn</a></td>
+<td width="33%" align="center"><a href="games/Alone-in-the-Dark-256/"><img src="games/Alone-in-the-Dark-256/Book.png" alt="A book page in English"><br>Alone in the Dark (256-color)</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Akatsuki-no-Bizantira/"><img src="games/Akatsuki-no-Bizantira/Shop.png" alt="A shop in English"><br>Bizantira of the Dawn</a></td>
+<td width="33%" align="center"><a href="games/Blackthorne/"><img src="games/Blackthorne/Dialogue.png" alt="Dialogue in English"><br>Blackthorne</a></td>
 <td width="33%" align="center"><a href="games/Darwins-Dilemma/"><img src="games/Darwins-Dilemma/Help.png" alt="Help page in English"><br>Darwin's Dilemma</a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="games/Epic/"><img src="games/Epic/Gameplay.png" alt="Mission orders in English"><br>Epic</a></td>
 <td width="33%" align="center"><a href="games/First-Queen-IV/"><img src="games/First-Queen-IV/Dialogue.png" alt="Dialogue in English"><br>First Queen IV: Barcia Senki</a></td>
 <td width="33%" align="center"><a href="games/Flappy-Plus/"><img src="games/Flappy-Plus/Gameplay.png" alt="Stage 1 gameplay"><br>Flappy Plus</a></td>
 </tr>
@@ -56,27 +61,32 @@ Choose a game for its patch, screenshots and notes.
 </tr>
 <tr>
 <td width="33%" align="center"><a href="games/Power-Dolls-S-Premium-Disk/"><img src="games/Power-Dolls-S-Premium-Disk/Biography.png" alt="A character biography in English"><br>Power Dolls S-Premium Disk</a></td>
+<td width="33%" align="center"><a href="games/Prince-of-Persia-2/"><img src="games/Prince-of-Persia-2/Story.png" alt="Opening story caption in English"><br>Prince of Persia 2: The Shadow and the Flame</a></td>
 <td width="33%" align="center"><a href="games/Puyo-Puyo-2/"><img src="games/Puyo-Puyo-2/Gameplay.png" alt="Mode selection, a biography, a rule screen and a tutorial in English"><br>Puyo Puyo 2</a></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="games/Revival-Xanadu/"><img src="games/Revival-Xanadu/Opening.png" alt="Opening story in English"><br>Revival Xanadu</a></td>
-</tr>
-<tr>
 <td width="33%" align="center"><a href="games/Revival-Xanadu-II-Remix/"><img src="games/Revival-Xanadu-II-Remix/Opening.png" alt="Opening story in English"><br>Revival Xanadu II Remix</a></td>
-<td width="33%" align="center"><a href="games/Sichuan/"><img src="games/Sichuan/Title.png" alt="Title screen in English"><br>Sichuan</a></td>
-<td width="33%" align="center"><a href="games/Star-Wars-Attack-on-the-Deathstar/"><img src="games/Star-Wars-Attack-on-the-Deathstar/Gameplay.png" alt="Space dogfight gameplay"><br>Star Wars: Attack on the Deathstar</a></td>
+<td width="33%" align="center"><a href="games/Shougi-Saikyou/"><img src="games/Shougi-Saikyou/Gameplay.png" alt="A shogi game in English"><br>Shougi Saikyou</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Sichuan/"><img src="games/Sichuan/Title.png" alt="Title screen in English"><br>Sichuan</a></td>
+<td width="33%" align="center"><a href="games/Slip-Stream-93-Rev-LIMIT/"><img src="games/Slip-Stream-93-Rev-LIMIT/Gameplay.png" alt="Cockpit racing view"><br>Slip Stream '93 Rev-LIMIT</a></td>
+<td width="33%" align="center"><a href="games/Soko-ban-Select-30/"><img src="games/Soko-ban-Select-30/Title.png" alt="Title screen in English"><br>Soko-ban Select 30</a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="games/Star-Wars-Attack-on-the-Deathstar/"><img src="games/Star-Wars-Attack-on-the-Deathstar/Gameplay.png" alt="Space dogfight gameplay"><br>Star Wars: Attack on the Deathstar</a></td>
 <td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 <td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
-<td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
 <td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
-<td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 <td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
@@ -88,7 +98,7 @@ Choose a game for its patch, screenshots and notes.
 3. Apply the patch to a copy with [Flips](https://github.com/Alcaro/Flips).
 4. Start the new `.hdi` in a PC-98 emulator, such as NP2kai.
 
-Most patches are IPS. The three 20 MB games use BPS because IPS cannot reach past 16 MB.
+Most patches are IPS. Larger images (over 16 MB) and a few others use BPS because IPS cannot reach past 16 MB.
 
 ## What to expect
 
