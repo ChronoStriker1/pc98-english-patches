@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 61 PC-98 games.
+English translation patches for 62 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -92,26 +92,26 @@ Choose a game for its patch, screenshots and notes.
 <tr>
 <td width="33%" align="center"><a href="games/Slip-Stream-93-Rev-LIMIT/"><img src="games/Slip-Stream-93-Rev-LIMIT/Gameplay.png" alt="Cockpit racing view"><br>Slip Stream '93 Rev-LIMIT</a></td>
 <td width="33%" align="center"><a href="games/Soko-ban-Select-30/"><img src="games/Soko-ban-Select-30/Title.png" alt="Title screen in English"><br>Soko-ban Select 30</a></td>
-<td width="33%" align="center"><a href="games/Space-Hulk/"><img src="games/Space-Hulk/Briefing.png" alt="Mission briefing in English"><br>Space Hulk</a></td>
+<td width="33%" align="center"><a href="games/Solfleet/"><img src="games/Solfleet/Battle.png" alt="Space battle screen in English"><br>Solfleet: Taiyoukei Renpou Kouryuuki</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Space-Hulk/"><img src="games/Space-Hulk/Briefing.png" alt="Mission briefing in English"><br>Space Hulk</a></td>
 <td width="33%" align="center"><a href="games/Space-Invaders/"><img src="games/Space-Invaders/Title.png" alt="Title screen with translated menu"><br>Space Invaders</a></td>
 <td width="33%" align="center"><a href="games/Star-Wars-Attack-on-the-Deathstar/"><img src="games/Star-Wars-Attack-on-the-Deathstar/Gameplay.png" alt="Space dogfight gameplay"><br>Star Wars: Attack on the Deathstar</a></td>
-<td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 <td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
 <td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
-<td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
 <td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
-<td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 <td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
-<td width="33%"></td>
 <td width="33%"></td>
 </tr>
 </table>
