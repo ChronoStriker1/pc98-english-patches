@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 48 PC-98 games.
+English translation patches for 51 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -40,38 +40,43 @@ Choose a game for its patch, screenshots and notes.
 <td width="33%" align="center"><a href="games/Darwins-Dilemma/"><img src="games/Darwins-Dilemma/Help.png" alt="Help page in English"><br>Darwin's Dilemma</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Eisei-Meijin-III/"><img src="games/Eisei-Meijin-III/Gameplay.png" alt="A classic shogi game in English"><br>Eisei Meijin III</a></td>
 <td width="33%" align="center"><a href="games/Epic/"><img src="games/Epic/Gameplay.png" alt="Mission orders in English"><br>Epic</a></td>
 <td width="33%" align="center"><a href="games/First-Queen-IV/"><img src="games/First-Queen-IV/Dialogue.png" alt="Dialogue in English"><br>First Queen IV: Barcia Senki</a></td>
-<td width="33%" align="center"><a href="games/Flappy-Plus/"><img src="games/Flappy-Plus/Gameplay.png" alt="Stage 1 gameplay"><br>Flappy Plus</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Flappy-Plus/"><img src="games/Flappy-Plus/Gameplay.png" alt="Stage 1 gameplay"><br>Flappy Plus</a></td>
 <td width="33%" align="center"><a href="games/Juushin-Rogus/"><img src="games/Juushin-Rogus/Gameplay.png" alt="The command screen in English"><br>Juushin Rogus</a></td>
 <td width="33%" align="center"><a href="games/Kremlin-Twilight-Espionage-Hen/"><img src="games/Kremlin-Twilight-Espionage-Hen/Briefing.png" alt="Operation briefing in English"><br>Kremlin Twilight: Espionage Hen</a></td>
-<td width="33%" align="center"><a href="games/Laser-Squad/"><img src="games/Laser-Squad/Stats.png" alt="Trooper statistics in English"><br>Laser Squad</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Laser-Squad/"><img src="games/Laser-Squad/Stats.png" alt="Trooper statistics in English"><br>Laser Squad</a></td>
+<td width="33%" align="center"><a href="games/Lord-of-Panzers/"><img src="games/Lord-of-Panzers/Briefing.png" alt="Mission briefing in English"><br>Lord of Panzers</a></td>
 <td width="33%" align="center"><a href="games/Madou-Monogatari-ARS/"><img src="games/Madou-Monogatari-ARS/Gameplay.png" alt="Dungeon menu in English"><br>Madou Monogatari A.R.S</a></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="games/Mega-lo-Mania/"><img src="games/Mega-lo-Mania/Help.png" alt="In-game help text in English"><br>Mega lo Mania</a></td>
 <td width="33%" align="center"><a href="games/Oozumou-Kao-Basho/"><img src="games/Oozumou-Kao-Basho/Title.png" alt="Title screen in English"><br>Oozumou Kao Basho</a></td>
+<td width="33%" align="center"><a href="games/Popful-Mail/"><img src="games/Popful-Mail/Menu.png" alt="Game menu in English"><br>Popful Mail</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Popful-Mail/"><img src="games/Popful-Mail/Menu.png" alt="Game menu in English"><br>Popful Mail</a></td>
 <td width="33%" align="center"><a href="games/Power-Dolls/"><img src="games/Power-Dolls/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls</a></td>
 <td width="33%" align="center"><a href="games/Power-Dolls-2/"><img src="games/Power-Dolls-2/Gameplay.png" alt="Battle commands in English"><br>Power Dolls 2</a></td>
+<td width="33%" align="center"><a href="games/Power-Dolls-2-Dash/"><img src="games/Power-Dolls-2-Dash/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls 2 Dash</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Power-Dolls-2-Dash/"><img src="games/Power-Dolls-2-Dash/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls 2 Dash</a></td>
 <td width="33%" align="center"><a href="games/Power-Dolls-S-Premium-Disk/"><img src="games/Power-Dolls-S-Premium-Disk/Biography.png" alt="A character biography in English"><br>Power Dolls S-Premium Disk</a></td>
 <td width="33%" align="center"><a href="games/Prince-of-Persia-2/"><img src="games/Prince-of-Persia-2/Story.png" alt="Opening story caption in English"><br>Prince of Persia 2: The Shadow and the Flame</a></td>
+<td width="33%" align="center"><a href="games/Puyo-Puyo-2/"><img src="games/Puyo-Puyo-2/Gameplay.png" alt="Mode selection, a biography, a rule screen and a tutorial in English"><br>Puyo Puyo 2</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Puyo-Puyo-2/"><img src="games/Puyo-Puyo-2/Gameplay.png" alt="Mode selection, a biography, a rule screen and a tutorial in English"><br>Puyo Puyo 2</a></td>
 <td width="33%" align="center"><a href="games/Revival-Xanadu/"><img src="games/Revival-Xanadu/Opening.png" alt="Opening story in English"><br>Revival Xanadu</a></td>
 <td width="33%" align="center"><a href="games/Revival-Xanadu-II-Remix/"><img src="games/Revival-Xanadu-II-Remix/Opening.png" alt="Opening story in English"><br>Revival Xanadu II Remix</a></td>
+<td width="33%" align="center"><a href="games/Shougi-Saikyou/"><img src="games/Shougi-Saikyou/Gameplay.png" alt="A shogi game in English"><br>Shougi Saikyou</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Shougi-Saikyou/"><img src="games/Shougi-Saikyou/Gameplay.png" alt="A shogi game in English"><br>Shougi Saikyou</a></td>
 <td width="33%" align="center"><a href="games/Sichuan/"><img src="games/Sichuan/Title.png" alt="Title screen in English"><br>Sichuan</a></td>
+<td width="33%" align="center"><a href="games/Slip-Stream-93/"><img src="games/Slip-Stream-93/Course.png" alt="Course description in English"><br>Slip Stream '93</a></td>
 <td width="33%" align="center"><a href="games/Slip-Stream-93-Rev-LIMIT/"><img src="games/Slip-Stream-93-Rev-LIMIT/Gameplay.png" alt="Cockpit racing view"><br>Slip Stream '93 Rev-LIMIT</a></td>
 </tr>
 <tr>
