@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 66 PC-98 games.
+English translation patches for 67 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -118,6 +118,11 @@ Choose a game for its patch, screenshots and notes.
 <td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 <td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 <td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
+<td width="33%"></td>
+<td width="33%"></td>
 </tr>
 </table>
 
