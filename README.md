@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 73 PC-98 games.
+English translation patches for 78 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -51,28 +51,33 @@ Choose a game for its patch, screenshots and notes.
 </tr>
 <tr>
 <td width="33%" align="center"><a href="games/Eisei-Meijin-III/"><img src="games/Eisei-Meijin-III/Gameplay.png" alt="A classic shogi game in English"><br>Eisei Meijin III</a></td>
+<td width="33%" align="center"><a href="games/El-Dominion/"><img src="games/El-Dominion/Equipment.png" alt="Weapon equipment screen in English"><br>El Dominion</a></td>
 <td width="33%" align="center"><a href="games/Epic/"><img src="games/Epic/Gameplay.png" alt="Mission orders in English"><br>Epic</a></td>
-<td width="33%" align="center"><a href="games/F-117A-Nighthawk/"><img src="games/F-117A-Nighthawk/Briefing.png" alt="Mission orders briefing in English"><br>F-117A Nighthawk Stealth Fighter 2.0</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/F-117A-Nighthawk/"><img src="games/F-117A-Nighthawk/Briefing.png" alt="Mission orders briefing in English"><br>F-117A Nighthawk Stealth Fighter 2.0</a></td>
 <td width="33%" align="center"><a href="games/F-117A-Nighthawk-256/"><img src="games/F-117A-Nighthawk-256/Briefing.png" alt="Mission orders briefing in English"><br>F-117A Nighthawk Stealth Fighter 2.0 (256-color)</a></td>
 <td width="33%" align="center"><a href="games/F29-Retaliator/"><img src="games/F29-Retaliator/Briefing.png" alt="Europe theater war update in English"><br>F29 Retaliator</a></td>
-<td width="33%" align="center"><a href="games/First-Queen-IV/"><img src="games/First-Queen-IV/Dialogue.png" alt="Dialogue in English"><br>First Queen IV: Barcia Senki</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/First-Queen-IV/"><img src="games/First-Queen-IV/Dialogue.png" alt="Dialogue in English"><br>First Queen IV: Barcia Senki</a></td>
 <td width="33%" align="center"><a href="games/Flappy-Plus/"><img src="games/Flappy-Plus/Gameplay.png" alt="Stage 1 gameplay"><br>Flappy Plus</a></td>
 <td width="33%" align="center"><a href="games/Flashback/"><img src="games/Flashback/Hologram.png" alt="Hologram cutscene in English"><br>Flashback</a></td>
-<td width="33%" align="center"><a href="games/Janpuu/"><img src="games/Janpuu/Gameplay.png" alt="Mahjong yaku breakdown in English"><br>Janpuu</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Hajimete-no-Daisenryaku/"><img src="games/Hajimete-no-Daisenryaku/Battle.png" alt="Tactical combat screen in English"><br>Hajimete no Daisenryaku</a></td>
+<td width="33%" align="center"><a href="games/Janpuu/"><img src="games/Janpuu/Gameplay.png" alt="Mahjong yaku breakdown in English"><br>Janpuu</a></td>
 <td width="33%" align="center"><a href="games/Janpuu-2/"><img src="games/Janpuu-2/Gameplay.png" alt="Mahjong yaku breakdown in English"><br>Janpuu 2</a></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="games/Juushin-Rogus/"><img src="games/Juushin-Rogus/Gameplay.png" alt="The command screen in English"><br>Juushin Rogus</a></td>
 <td width="33%" align="center"><a href="games/Kremlin-Twilight-Espionage-Hen/"><img src="games/Kremlin-Twilight-Espionage-Hen/Briefing.png" alt="Operation briefing in English"><br>Kremlin Twilight: Espionage Hen</a></td>
+<td width="33%" align="center"><a href="games/Laser-Squad/"><img src="games/Laser-Squad/Stats.png" alt="Trooper statistics in English"><br>Laser Squad</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Laser-Squad/"><img src="games/Laser-Squad/Stats.png" alt="Trooper statistics in English"><br>Laser Squad</a></td>
 <td width="33%" align="center"><a href="games/Lord-of-Panzers/"><img src="games/Lord-of-Panzers/Briefing.png" alt="Mission briefing in English"><br>Lord of Panzers</a></td>
 <td width="33%" align="center"><a href="games/Madou-Monogatari-ARS/"><img src="games/Madou-Monogatari-ARS/Gameplay.png" alt="Dungeon menu in English"><br>Madou Monogatari A.R.S</a></td>
+<td width="33%" align="center"><a href="games/Mahjong-Goku-Tenjiku/"><img src="games/Mahjong-Goku-Tenjiku/Rules.png" alt="Rule settings menu in English"><br>Mahjong Goku Tenjiku</a></td>
 </tr>
 <tr>
 <td width="33%" align="center"><a href="games/Mahjong-Plus/"><img src="games/Mahjong-Plus/Gameplay.png" alt="Mahjong table in English"><br>Mahjong Plus</a></td>
@@ -100,39 +105,39 @@ Choose a game for its patch, screenshots and notes.
 <td width="33%" align="center"><a href="games/Revival-Xanadu-II-Remix/"><img src="games/Revival-Xanadu-II-Remix/Opening.png" alt="Opening story in English"><br>Revival Xanadu II Remix</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Sangokushi-Fighter/"><img src="games/Sangokushi-Fighter/Versus.png" alt="Versus matchup screen in English"><br>Sangoku Bushou Souha: Sangokushi Fighter</a></td>
 <td width="33%" align="center"><a href="games/Sekai-Seifuku-Colonial-Conquest/"><img src="games/Sekai-Seifuku-Colonial-Conquest/Gameplay.png" alt="Strategic world map gameplay in English"><br>Sekai Seifuku: Colonial Conquest</a></td>
+<td width="33%" align="center"><a href="games/Shougi-Bijin-Taikyoku/"><img src="games/Shougi-Bijin-Taikyoku/Gameplay.png" alt="Live shogi board and move log in English"><br>Shougi Bijin Taikyoku</a></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="games/Shougi-Saikyou/"><img src="games/Shougi-Saikyou/Gameplay.png" alt="A shogi game in English"><br>Shougi Saikyou</a></td>
 <td width="33%" align="center"><a href="games/Sichuan/"><img src="games/Sichuan/Title.png" alt="Title screen in English"><br>Sichuan</a></td>
+<td width="33%" align="center"><a href="games/Slip-Stream-93/"><img src="games/Slip-Stream-93/Course.png" alt="Course description in English"><br>Slip Stream '93</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Slip-Stream-93/"><img src="games/Slip-Stream-93/Course.png" alt="Course description in English"><br>Slip Stream '93</a></td>
 <td width="33%" align="center"><a href="games/Slip-Stream-93-Rev-LIMIT/"><img src="games/Slip-Stream-93-Rev-LIMIT/Gameplay.png" alt="Cockpit racing view"><br>Slip Stream '93 Rev-LIMIT</a></td>
 <td width="33%" align="center"><a href="games/Soko-ban-Select-30/"><img src="games/Soko-ban-Select-30/Title.png" alt="Title screen in English"><br>Soko-ban Select 30</a></td>
+<td width="33%" align="center"><a href="games/Solfleet/"><img src="games/Solfleet/Battle.png" alt="Space battle screen in English"><br>Solfleet: Taiyoukei Renpou Kouryuuki</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Solfleet/"><img src="games/Solfleet/Battle.png" alt="Space battle screen in English"><br>Solfleet: Taiyoukei Renpou Kouryuuki</a></td>
 <td width="33%" align="center"><a href="games/Space-Hulk/"><img src="games/Space-Hulk/Briefing.png" alt="Mission briefing in English"><br>Space Hulk</a></td>
 <td width="33%" align="center"><a href="games/Space-Invaders/"><img src="games/Space-Invaders/Title.png" alt="Title screen with translated menu"><br>Space Invaders</a></td>
+<td width="33%" align="center"><a href="games/Star-Wars-Attack-on-the-Deathstar/"><img src="games/Star-Wars-Attack-on-the-Deathstar/Gameplay.png" alt="Space dogfight gameplay"><br>Star Wars: Attack on the Deathstar</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Star-Wars-Attack-on-the-Deathstar/"><img src="games/Star-Wars-Attack-on-the-Deathstar/Gameplay.png" alt="Space dogfight gameplay"><br>Star Wars: Attack on the Deathstar</a></td>
 <td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 <td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
+<td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
 <td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
+<td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 <td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 <td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
-</tr>
-<tr>
 <td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
-<td width="33%"></td>
-<td width="33%"></td>
 </tr>
 </table>
 
