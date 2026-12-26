@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 100 PC-98 games.
+English translation patches for 101 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -167,14 +167,15 @@ Choose a game for its patch, screenshots and notes.
 <tr>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
 <td width="33%" align="center"><a href="games/The-Legend-of-Kyrandia/"><img src="games/The-Legend-of-Kyrandia/Gameplay.png" alt="Talking Tree cutscene inside Brandon's home in English"><br>The Legend of Kyrandia</a></td>
-<td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
+<td width="33%" align="center"><a href="games/Lord-of-the-Rings-Vol-1/"><img src="games/Lord-of-the-Rings-Vol-1/Gameplay.png" alt="Leaving Bag End with Sam and Pippin in English"><br>The Lord of the Rings, Volume I: The Fellowship of the Ring</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 <td width="33%" align="center"><a href="games/Ultra-Sakusen/"><img src="games/Ultra-Sakusen/Briefing.png" alt="Episode 1 mission briefing and command panel in English"><br>Ultra Sakusen: Katokutai Shutsugeki Seyo!</a></td>
 <td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
-<td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
 <td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
 </tr>
 </table>
