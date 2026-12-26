@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 116 PC-98 games.
+English translation patches for 117 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -200,6 +200,7 @@ Choose a game for its patch, screenshots and notes.
 <td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/War-in-the-South-Pacific/"><img src="games/War-in-the-South-Pacific/Map.png" alt="Strategic South Pacific map with English menus and task forces"><br>War in the South Pacific: Clash! Japanese &amp; U.S. Task Forces</a></td>
 <td width="33%" align="center"><a href="games/Wing-Commander-Armada/"><img src="games/Wing-Commander-Armada/Combat.png" alt="Live 256-color cockpit dogfight against a Kilrathi Dralthi"><br>Wing Commander: Armada</a></td>
 <td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
 </tr>
