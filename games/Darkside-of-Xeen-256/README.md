@@ -30,7 +30,7 @@ New World Computing / StarCraft, 1994 (PC-9821).
 The full campaign was not played to completion. Testing was done in the NP2kai emulator and on a PC-9821Cu10.
 
 - Checked in NP2kai (PEGC 256-color): intro logo/subtitle, Title Menu, Start/Load menus, Slot 1 creation, Castleview opening (`Zelda the Herbalist`), Character Sheet, Inventory, Quick Reference, Spellbook, Quest Items, Automap (`North`), live Goblin combat, `Jethro the Cartographer` quest, Control Panel, saving (`DARK.CUR` and `DARK01.SAV`), quitting to DOS, and cold-restart reload.
-- Checked on a PC-9821Cu10: started, created and saved a new game in Castleview, rebooted across a full reset, and reloaded the exact same view. Music was not confirmed on the Cu10; in NP2kai sound matches MS-DOS.
+- Checked on a PC-9821Cu10: started, created and saved a new game in Castleview, rebooted across a full reset, and reloaded the exact same view; music matched NP2kai.
 - Not tested in live play: full opening cutscene, towns/dungeons beyond Castleview, shops/tavern/bank/guilds, Clouds of Xeen linking, late-game quests, or endings.
 
 ## Apply the patch
