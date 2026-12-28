@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 132 PC-98 games.
+English translation patches for 134 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -216,16 +216,20 @@ Choose a game for its patch, screenshots and notes.
 </tr>
 <tr>
 <td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
+<td width="33%" align="center"><a href="games/Ultima-Underworld-II/"><img src="games/Ultima-Underworld-II/Dialogue.png" alt="Conversation with Lord British in Castle Britannia in English"><br>Ultima Underworld II: Labyrinth of Worlds</a></td>
 <td width="33%" align="center"><a href="games/Ultima-Underworld/"><img src="games/Ultima-Underworld/Dialogue.png" alt="NPC conversation with Bragit with space-aware English word wrapping"><br>Ultima Underworld: The Stygian Abyss</a></td>
-<td width="33%" align="center"><a href="games/Ultra-Sakusen/"><img src="games/Ultra-Sakusen/Briefing.png" alt="Episode 1 mission briefing and command panel in English"><br>Ultra Sakusen: Katokutai Shutsugeki Seyo!</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Ultima-VIII-Pagan/"><img src="games/Ultima-VIII-Pagan/Dialogue.png" alt="Conversation with Devon on Tenebrae dock in restored proportional medieval font"><br>Ultima VIII: Pagan</a></td>
+<td width="33%" align="center"><a href="games/Ultra-Sakusen/"><img src="games/Ultra-Sakusen/Briefing.png" alt="Episode 1 mission briefing and command panel in English"><br>Ultra Sakusen: Katokutai Shutsugeki Seyo!</a></td>
 <td width="33%" align="center"><a href="games/Umanari-1-Furlong-Theater-2/"><img src="games/Umanari-1-Furlong-Theater-2/RacingPaper.png" alt="Aligned 9-column Racing Paper in English"><br>Umanari 1 Furlong Theater 2</a></td>
+</tr>
+<tr>
 <td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 <td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
+<td width="33%" align="center"><a href="games/War-in-the-South-Pacific/"><img src="games/War-in-the-South-Pacific/Map.png" alt="Strategic South Pacific map with English menus and task forces"><br>War in the South Pacific: Clash! Japanese &amp; U.S. Task Forces</a></td>
 </tr>
 <tr>
-<td width="33%" align="center"><a href="games/War-in-the-South-Pacific/"><img src="games/War-in-the-South-Pacific/Map.png" alt="Strategic South Pacific map with English menus and task forces"><br>War in the South Pacific: Clash! Japanese &amp; U.S. Task Forces</a></td>
 <td width="33%" align="center"><a href="games/Wing-Commander-Armada/"><img src="games/Wing-Commander-Armada/Combat.png" alt="Live 256-color cockpit dogfight against a Kilrathi Dralthi"><br>Wing Commander: Armada</a></td>
 <td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
 </tr>
