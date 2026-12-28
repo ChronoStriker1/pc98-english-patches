@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 121 PC-98 games.
+English translation patches for 122 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -176,40 +176,41 @@ Choose a game for its patch, screenshots and notes.
 </tr>
 <tr>
 <td width="33%" align="center"><a href="games/Space-Invaders/"><img src="games/Space-Invaders/Title.png" alt="Title screen with translated menu"><br>Space Invaders</a></td>
+<td width="33%" align="center"><a href="games/Star-Striders/"><img src="games/Star-Striders/Dialogue.png" alt="Opening dialogue with localized portrait nameplates in English"><br>Star Striders</a></td>
 <td width="33%" align="center"><a href="games/Star-Wars-Attack-on-the-Deathstar/"><img src="games/Star-Wars-Attack-on-the-Deathstar/Gameplay.png" alt="Space dogfight gameplay"><br>Star Wars: Attack on the Deathstar</a></td>
-<td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 <td width="33%" align="center"><a href="games/Syndicate/"><img src="games/Syndicate/Briefing.png" alt="Mission briefing in English"><br>Syndicate (16-color)</a></td>
 <td width="33%" align="center"><a href="games/Syndicate-256/"><img src="games/Syndicate-256/Briefing.png" alt="Mission briefing in English (256-color)"><br>Syndicate (256-color)</a></td>
-<td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
 <td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
 <td width="33%" align="center"><a href="games/TFX/"><img src="games/TFX/Mission.png" alt="Flash Point Libya briefing in English"><br>TFX</a></td>
-<td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-III/"><img src="games/Eiyuu-Densetsu-III/Dialogue.png" alt="Dialogue in Ragpick Village in English"><br>The Legend of Heroes III: The White Witch</a></td>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
-<td width="33%" align="center"><a href="games/The-Legend-of-Kyrandia/"><img src="games/The-Legend-of-Kyrandia/Gameplay.png" alt="Talking Tree cutscene inside Brandon's home in English"><br>The Legend of Kyrandia</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/The-Legend-of-Kyrandia/"><img src="games/The-Legend-of-Kyrandia/Gameplay.png" alt="Talking Tree cutscene inside Brandon's home in English"><br>The Legend of Kyrandia</a></td>
 <td width="33%" align="center"><a href="games/Lord-of-the-Rings-Vol-1/"><img src="games/Lord-of-the-Rings-Vol-1/Gameplay.png" alt="Leaving Bag End with Sam and Pippin in English"><br>The Lord of the Rings, Volume I: The Fellowship of the Ring</a></td>
 <td width="33%" align="center"><a href="games/Lord-of-the-Rings-Vol-2/"><img src="games/Lord-of-the-Rings-Vol-2/Gameplay.png" alt="Meeting Dorlas of the Rohirrim in English"><br>The Lord of the Rings, Volume II: The Two Towers</a></td>
-<td width="33%" align="center"><a href="games/Tokyo-Twilight-Busters/"><img src="games/Tokyo-Twilight-Busters/Dialogue.png" alt="Prologue dialogue in English"><br>Tokyo Twilight Busters</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Tokyo-Twilight-Busters/"><img src="games/Tokyo-Twilight-Busters/Dialogue.png" alt="Prologue dialogue in English"><br>Tokyo Twilight Busters</a></td>
 <td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 <td width="33%" align="center"><a href="games/Ultra-Sakusen/"><img src="games/Ultra-Sakusen/Briefing.png" alt="Episode 1 mission briefing and command panel in English"><br>Ultra Sakusen: Katokutai Shutsugeki Seyo!</a></td>
-<td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
 <td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
 <td width="33%" align="center"><a href="games/War-in-the-South-Pacific/"><img src="games/War-in-the-South-Pacific/Map.png" alt="Strategic South Pacific map with English menus and task forces"><br>War in the South Pacific: Clash! Japanese &amp; U.S. Task Forces</a></td>
-<td width="33%" align="center"><a href="games/Wing-Commander-Armada/"><img src="games/Wing-Commander-Armada/Combat.png" alt="Live 256-color cockpit dogfight against a Kilrathi Dralthi"><br>Wing Commander: Armada</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Wing-Commander-Armada/"><img src="games/Wing-Commander-Armada/Combat.png" alt="Live 256-color cockpit dogfight against a Kilrathi Dralthi"><br>Wing Commander: Armada</a></td>
 <td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
 </tr>
 </table>
