@@ -30,10 +30,10 @@ MicroProse, 1995 (PC-9821, 256-color PEGC).
 
 ## Testing
 
-Later campaigns (`C2`–`C12`), completed mission landings, physical joystick/mouse/keyboard, and MPU-PC98II MIDI modes were not played through. Testing was done in the NP2kai emulator and on a PC-9821Cu10.
+Four of the twelve campaigns were not started on the PC-9821Cu10, and no full campaign was played through to completion; physical joystick/mouse/keyboard and MPU-PC98II MIDI modes were also not tested. Testing was done in the NP2kai emulator and on a PC-9821Cu10.
 
 - Checked in NP2kai: title menu, Hall of Fame, Squadron pilot creation (`Chrono`), Campaign Summary, Difficulty, Mission 1 Status & Briefing, Arming, 3D carrier cockpit (flare & speed brake), In-Flight Options, `SETUP.EXE`, cold-reboot Mission Debriefing & Mission Summary, Mission 2 Status, persisted Squadron reload (`SORTIES: 1`, `Active`), airborne Scramble 3D combat, and bit-exact `PC-9801-86` opening audio parity.
-- Checked on a PC-9821Cu10 (using the exact files of the released HDI): opening with music, title, campaign screen, pilot rename, briefing, carrier cockpit in correct colors, flare and speed brake with sound, Abort -> clean debriefing -> campaign advanced to Mission 2, Scramble dogfight, both exit paths (`Exit to DOS`, `Quit`), and campaign persistence after a full reset.
+- Checked on a PC-9821Cu10 (using the exact files of the released HDI): opening with music, title, campaign screen, pilot rename, briefing, carrier cockpit in correct colors, flare and speed brake with sound, Abort -> clean debriefing -> campaign advanced to Mission 2, Scramble dogfight, completed carrier landing in the Oceana *Carrier Landing* training mission (takeoff, circuit, 3-wire arrestment, 4.0 landing rating, debriefing, map, and squadron roster showing 1 sortie), both exit paths (`Exit to DOS`, `Quit`), and campaign persistence after a full reset.
 
 ## Apply the patch
 
