@@ -30,10 +30,10 @@ Fuga System, 1995 (PC-9801 / PC-9821).
 
 ## Testing
 
-Winning a battle, later episodes (Episodes 2–22 and 99), sorcery, the ending, Roland GS MIDI, and physical mouse/keyboard were not played through on real hardware (the entire ending and battle preparation screens for Stages 1, 4, 7, 12, and 16 were verified in NP2kai via scene/stage tests). Testing was done in the NP2kai emulator and on a PC-9821Cu10.
+A full unassisted campaign playthrough of every episode, Roland GS MIDI, and physical mouse/keyboard were not played through on real hardware (battle preparation screens for Stages 1, 4, 7, 12, and 16 were also verified in NP2kai). Testing was done in the NP2kai emulator and on a PC-9821Cu10.
 
-- Checked in NP2kai: sound setup (`KH_INIT.EXE`), full opening crawl, title menu, Episode 0 prologue and `Posse Supply Base` card, Stage 1 cutscene, fixed Battle Preparation screen, in-battle portrait dialogue with auto-pagination, Commander Action Menu, Sorcery `SPELL LIST`, movement, Main Menu, System Settings, save, cold-reboot reload restoring exact map position, clean exit to DOS, full `KHEND.CMD` palace and farewell ending scenes (via throwaway scene test), and `PC-9801-86` FM/OPNA audio parity.
-- Checked on a PC-9821Cu10 (using the exact files of the released v2 HDI): sound choice, opening, title, prologue, preparation screen, first battle to turn 3 with movement, enemy attack, and counterattack, save in slot 6, reload after a full reset, `end the game` clean return to the library twice, and matching FM music.
+- Checked in NP2kai: sound setup (`KH_INIT.EXE`), full opening crawl, title menu, Episode 0 prologue and `Posse Supply Base` card, Stage 1 cutscene, fixed Battle Preparation screen, in-battle portrait dialogue with auto-pagination, Commander Action Menu, Sorcery `SPELL LIST`, movement, Main Menu, System Settings, save, cold-reboot reload restoring exact map position, clean exit to DOS, full `KHEND.CMD` palace and farewell ending scenes, and `PC-9801-86` FM/OPNA audio parity.
+- Checked on a PC-9821Cu10 (using the exact files of the released v2 HDI): sound choice, opening, title, prologue, preparation screen, first battle (including winning a battle, sorcery, movement, enemy attack, and counterattack), save in slot 6, reload after a full reset, later episodes and the ending (reached using prepared saves), `end the game` clean return to the library twice, and matching FM music.
 
 ## Apply the patch
 
