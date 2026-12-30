@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 165 PC-98 games.
+English translation patches for 166 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -283,6 +283,9 @@ Choose a game for its patch, screenshots and notes.
 <td width="33%" align="center"><a href="games/Wizardry-VII/"><img src="games/Wizardry-VII/Dialogue.png" alt="Vi Domina rocket encounter with restored Sir-Tech English font"><br>Wizardry VII: Crusaders of the Dark Savant</a></td>
 <td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
 <td width="33%" align="center"><a href="games/Wolfish-Gallop/"><img src="games/Wolfish-Gallop/Profile.png" alt="Relocated 10-line character biography in English"><br>Wolfish Gallop: Solomon no Isan</a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="games/Worlds-of-Ultima-The-Savage-Empire/"><img src="games/Worlds-of-Ultima-The-Savage-Empire/Dialogue.png" alt="Intanya conversation in Eodon with English keywords and centered Name button"><br>Worlds of Ultima: The Savage Empire</a></td>
 </tr>
 </table>
 
