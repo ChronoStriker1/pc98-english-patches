@@ -1,6 +1,6 @@
 # PC-98 English patches
 
-English translation patches for 167 PC-98 games.
+English translation patches for 168 PC-98 games.
 
 This repository has patches only. You need your own copy of each game.
 
@@ -165,126 +165,127 @@ Choose a game for its patch, screenshots and notes.
 <td width="33%" align="center"><a href="games/Phantasie-IV/"><img src="games/Phantasie-IV/Town.png" alt="Pendragon Town screen in English"><br>Phantasie IV: The Birth of Heroes</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Planets-Edge/"><img src="games/Planets-Edge/Briefing.png" alt="Commander Mason Polk Moonbase briefing in English"><br>Planet's Edge: The Point of No Return</a></td>
 <td width="33%" align="center"><a href="games/Popful-Mail/"><img src="games/Popful-Mail/Menu.png" alt="Game menu in English"><br>Popful Mail</a></td>
 <td width="33%" align="center"><a href="games/Power-Dolls/"><img src="games/Power-Dolls/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls</a></td>
-<td width="33%" align="center"><a href="games/Power-Dolls-2/"><img src="games/Power-Dolls-2/Gameplay.png" alt="Battle commands in English"><br>Power Dolls 2</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Power-Dolls-2/"><img src="games/Power-Dolls-2/Gameplay.png" alt="Battle commands in English"><br>Power Dolls 2</a></td>
 <td width="33%" align="center"><a href="games/Power-Dolls-2-Dash/"><img src="games/Power-Dolls-2-Dash/Gameplay.png" alt="A tactical battle in English"><br>Power Dolls 2 Dash</a></td>
 <td width="33%" align="center"><a href="games/Power-Dolls-S-Premium-Disk/"><img src="games/Power-Dolls-S-Premium-Disk/Biography.png" alt="A character biography in English"><br>Power Dolls S-Premium Disk</a></td>
-<td width="33%" align="center"><a href="games/Prince-of-Persia-2/"><img src="games/Prince-of-Persia-2/Story.png" alt="Opening story caption in English"><br>Prince of Persia 2: The Shadow and the Flame</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Prince-of-Persia-2/"><img src="games/Prince-of-Persia-2/Story.png" alt="Opening story caption in English"><br>Prince of Persia 2: The Shadow and the Flame</a></td>
 <td width="33%" align="center"><a href="games/Puyo-Puyo-2/"><img src="games/Puyo-Puyo-2/Gameplay.png" alt="Mode selection, a biography, a rule screen and a tutorial in English"><br>Puyo Puyo 2</a></td>
 <td width="33%" align="center"><a href="games/Quarterstaff-The-Tomb-of-Setmoth/"><img src="games/Quarterstaff-The-Tomb-of-Setmoth/Gameplay.png" alt="Descending Passage with proportional English word-wrapping and full room name"><br>Quarterstaff: The Tomb of Setmoth</a></td>
-<td width="33%" align="center"><a href="games/Quiz-Sangokushi/"><img src="games/Quiz-Sangokushi/Quiz.png" alt="Two-player Three Kingdoms trivia battle in English"><br>Quiz Chiryaku no Hasha: Sangokushi Kitan</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Quiz-Sangokushi/"><img src="games/Quiz-Sangokushi/Quiz.png" alt="Two-player Three Kingdoms trivia battle in English"><br>Quiz Chiryaku no Hasha: Sangokushi Kitan</a></td>
 <td width="33%" align="center"><a href="games/Quiz-de-Grand-Prix/"><img src="games/Quiz-de-Grand-Prix/Quiz.png" alt="Super License F1 trivia quiz in English"><br>Quiz de Grand Prix</a></td>
 <td width="33%" align="center"><a href="games/Ranma-1-2-Ougi-Jaanken/"><img src="games/Ranma-1-2-Ougi-Jaanken/Gameplay.png" alt="Live Jaanken puzzle match in English"><br>Ranma 1/2: Ougi Jaanken</a></td>
-<td width="33%" align="center"><a href="games/Red-Storm-Rising/"><img src="games/Red-Storm-Rising/ControlRoom.png" alt="Submarine Control Room orders screen in English"><br>Red Storm Rising</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Red-Storm-Rising/"><img src="games/Red-Storm-Rising/ControlRoom.png" alt="Submarine Control Room orders screen in English"><br>Red Storm Rising</a></td>
 <td width="33%" align="center"><a href="games/Revival-Xanadu/"><img src="games/Revival-Xanadu/Opening.png" alt="Opening story in English"><br>Revival Xanadu</a></td>
 <td width="33%" align="center"><a href="games/Revival-Xanadu-Easy-Mode/"><img src="games/Revival-Xanadu-Easy-Mode/Opening.png" alt="Opening story in English"><br>Revival Xanadu Easy Mode (FD version)</a></td>
-<td width="33%" align="center"><a href="games/Revival-Xanadu-II-Remix/"><img src="games/Revival-Xanadu-II-Remix/Opening.png" alt="Opening story in English"><br>Revival Xanadu II Remix</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Revival-Xanadu-II-Remix/"><img src="games/Revival-Xanadu-II-Remix/Opening.png" alt="Opening story in English"><br>Revival Xanadu II Remix</a></td>
 <td width="33%" align="center"><a href="games/Rommel-Battles-for-North-Africa/"><img src="games/Rommel-Battles-for-North-Africa/Gameplay.png" alt="Axis tactical map and Battlefront HUD in English"><br>Rommel: Battles for North Africa</a></td>
 <td width="33%" align="center"><a href="games/Ryuuki-Denshou-Dragoon/"><img src="games/Ryuuki-Denshou-Dragoon/Field.png" alt="Norston Village field menu in English"><br>Ryuuki Denshou: Dragoon</a></td>
-<td width="33%" align="center"><a href="games/Sangokushi-Fighter/"><img src="games/Sangokushi-Fighter/Versus.png" alt="Versus matchup screen in English"><br>Sangoku Bushou Souha: Sangokushi Fighter</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Sangokushi-Fighter/"><img src="games/Sangokushi-Fighter/Versus.png" alt="Versus matchup screen in English"><br>Sangoku Bushou Souha: Sangokushi Fighter</a></td>
 <td width="33%" align="center"><a href="games/Sangokushi-Eiketsuden/"><img src="games/Sangokushi-Eiketsuden/Camp.png" alt="Chenliu camp with localized sidebar and EIKETSUDEN banner"><br>Sangokushi Eiketsuden</a></td>
 <td width="33%" align="center"><a href="games/Sekai-Seifuku-Colonial-Conquest/"><img src="games/Sekai-Seifuku-Colonial-Conquest/Gameplay.png" alt="Strategic world map gameplay in English"><br>Sekai Seifuku: Colonial Conquest</a></td>
-<td width="33%" align="center"><a href="games/ShadowCaster/"><img src="games/ShadowCaster/Obelisk.png" alt="Obelisk message in English during first-person exploration"><br>ShadowCaster</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/ShadowCaster/"><img src="games/ShadowCaster/Obelisk.png" alt="Obelisk message in English during first-person exploration"><br>ShadowCaster</a></td>
 <td width="33%" align="center"><a href="games/Shougi-Bijin-Taikyoku/"><img src="games/Shougi-Bijin-Taikyoku/Gameplay.png" alt="Live shogi board and move log in English"><br>Shougi Bijin Taikyoku</a></td>
 <td width="33%" align="center"><a href="games/Shougi-Saikyou/"><img src="games/Shougi-Saikyou/Gameplay.png" alt="A shogi game in English"><br>Shougi Saikyou</a></td>
-<td width="33%" align="center"><a href="games/Shougi-Seiten/"><img src="games/Shougi-Seiten/Gameplay.png" alt="Live shogi match with Western move record in English"><br>Shougi Seiten</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Shougi-Seiten/"><img src="games/Shougi-Seiten/Gameplay.png" alt="Live shogi match with Western move record in English"><br>Shougi Seiten</a></td>
 <td width="33%" align="center"><a href="games/Sichuan/"><img src="games/Sichuan/Title.png" alt="Title screen in English"><br>Sichuan</a></td>
 <td width="33%" align="center"><a href="games/Sid-Meiers-Civilization/"><img src="games/Sid-Meiers-Civilization/City.png" alt="City screen for Rome in English"><br>Sid Meier's Civilization</a></td>
-<td width="33%" align="center"><a href="games/Railroad-Tycoon-Deluxe/"><img src="games/Railroad-Tycoon-Deluxe/BalanceSheet.png" alt="Balance Sheet financial report in English"><br>Sid Meier's Railroad Tycoon Deluxe</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Railroad-Tycoon-Deluxe/"><img src="games/Railroad-Tycoon-Deluxe/BalanceSheet.png" alt="Balance Sheet financial report in English"><br>Sid Meier's Railroad Tycoon Deluxe</a></td>
 <td width="33%" align="center"><a href="games/SimAnt-Book/"><img src="games/SimAnt-Book/Encyclopedia.png" alt="SimAnt Information System encyclopedia with proportional font and red glossary link"><br>SimAnt Book (LOGiN Disk &amp; Book Series)</a></td>
 <td width="33%" align="center"><a href="games/SimCity-2000/"><img src="games/SimCity-2000/Gameplay.png" alt="Live Lakeland city map, toolbar, and English top menu bar"><br>SimCity 2000</a></td>
-<td width="33%" align="center"><a href="games/SimCity-2000-DX/"><img src="games/SimCity-2000-DX/Gameplay.png" alt="Live DX San Francisco scenario map with English landmarks and menus"><br>SimCity 2000 DX</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/SimCity-2000-DX/"><img src="games/SimCity-2000-DX/Gameplay.png" alt="Live DX San Francisco scenario map with English landmarks and menus"><br>SimCity 2000 DX</a></td>
 <td width="33%" align="center"><a href="games/SimEarth/"><img src="games/SimEarth/Gameplay.png" alt="Geosphere Model panel and live planet simulation in English"><br>SimEarth: The Living Planet</a></td>
 <td width="33%" align="center"><a href="games/SimFarm/"><img src="games/SimFarm/Gameplay.png" alt="Live SimFarm gameplay and Map window with English top menu bar"><br>SimFarm</a></td>
-<td width="33%" align="center"><a href="games/Slip-Stream-93/"><img src="games/Slip-Stream-93/Course.png" alt="Course description in English"><br>Slip Stream '93</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Slip-Stream-93/"><img src="games/Slip-Stream-93/Course.png" alt="Course description in English"><br>Slip Stream '93</a></td>
 <td width="33%" align="center"><a href="games/Slip-Stream-93-Rev-LIMIT/"><img src="games/Slip-Stream-93-Rev-LIMIT/Gameplay.png" alt="Cockpit racing view"><br>Slip Stream '93 Rev-LIMIT</a></td>
 <td width="33%" align="center"><a href="games/Soko-ban-Select-30/"><img src="games/Soko-ban-Select-30/Title.png" alt="Title screen in English"><br>Soko-ban Select 30</a></td>
-<td width="33%" align="center"><a href="games/Solfleet/"><img src="games/Solfleet/Battle.png" alt="Space battle screen in English"><br>Solfleet: Taiyoukei Renpou Kouryuuki</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Solfleet/"><img src="games/Solfleet/Battle.png" alt="Space battle screen in English"><br>Solfleet: Taiyoukei Renpou Kouryuuki</a></td>
 <td width="33%" align="center"><a href="games/Space-Hulk/"><img src="games/Space-Hulk/Briefing.png" alt="Mission briefing in English"><br>Space Hulk</a></td>
 <td width="33%" align="center"><a href="games/Space-Invaders/"><img src="games/Space-Invaders/Title.png" alt="Title screen with translated menu"><br>Space Invaders</a></td>
-<td width="33%" align="center"><a href="games/Star-Striders/"><img src="games/Star-Striders/Dialogue.png" alt="Opening dialogue with localized portrait nameplates in English"><br>Star Striders</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Star-Striders/"><img src="games/Star-Striders/Dialogue.png" alt="Opening dialogue with localized portrait nameplates in English"><br>Star Striders</a></td>
 <td width="33%" align="center"><a href="games/Star-Wars-Attack-on-the-Deathstar/"><img src="games/Star-Wars-Attack-on-the-Deathstar/Gameplay.png" alt="Space dogfight gameplay"><br>Star Wars: Attack on the Deathstar</a></td>
 <td width="33%" align="center"><a href="games/Strategic-Air-Force/"><img src="games/Strategic-Air-Force/Battle.png" alt="Air raid battle over Tokyo in English"><br>Strategic Air Force (Senryaku Kuugun)</a></td>
-<td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Stratego/"><img src="games/Stratego/Gameplay.png" alt="A battle on the board in English"><br>Stratego</a></td>
 <td width="33%" align="center"><a href="games/Syndicate/"><img src="games/Syndicate/Briefing.png" alt="Mission briefing in English"><br>Syndicate (16-color)</a></td>
 <td width="33%" align="center"><a href="games/Syndicate-256/"><img src="games/Syndicate-256/Briefing.png" alt="Mission briefing in English (256-color)"><br>Syndicate (256-color)</a></td>
-<td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/A-Ressha-de-Ikou-III/"><img src="games/A-Ressha-de-Ikou-III/StockMarket.png" alt="The stock market in English"><br>Take the A-Train III HD</a></td>
 <td width="33%" align="center"><a href="games/Tetris-2-Bombliss/"><img src="games/Tetris-2-Bombliss/Gameplay.png" alt="Bombliss gameplay"><br>Tetris 2 + Bombliss</a></td>
 <td width="33%" align="center"><a href="games/TFX/"><img src="games/TFX/Mission.png" alt="Flash Point Libya briefing in English"><br>TFX</a></td>
-<td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/The-Incredible-Machine/"><img src="games/The-Incredible-Machine/Goal.png" alt="Puzzle goal in English"><br>The Incredible Machine</a></td>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-III/"><img src="games/Eiyuu-Densetsu-III/Dialogue.png" alt="Dialogue in Ragpick Village in English"><br>The Legend of Heroes III: The White Witch</a></td>
 <td width="33%" align="center"><a href="games/Eiyuu-Densetsu-IV/"><img src="games/Eiyuu-Densetsu-IV/Dialogue.png" alt="Dialogue in English"><br>The Legend of Heroes IV: A Tear of Vermillion</a></td>
-<td width="33%" align="center"><a href="games/The-Legend-of-Kyrandia/"><img src="games/The-Legend-of-Kyrandia/Gameplay.png" alt="Talking Tree cutscene inside Brandon's home in English"><br>The Legend of Kyrandia</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/The-Legend-of-Kyrandia/"><img src="games/The-Legend-of-Kyrandia/Gameplay.png" alt="Talking Tree cutscene inside Brandon's home in English"><br>The Legend of Kyrandia</a></td>
 <td width="33%" align="center"><a href="games/Lord-of-the-Rings-Vol-1/"><img src="games/Lord-of-the-Rings-Vol-1/Gameplay.png" alt="Leaving Bag End with Sam and Pippin in English"><br>The Lord of the Rings, Volume I: The Fellowship of the Ring</a></td>
 <td width="33%" align="center"><a href="games/Lord-of-the-Rings-Vol-2/"><img src="games/Lord-of-the-Rings-Vol-2/Gameplay.png" alt="Meeting Dorlas of the Rohirrim in English"><br>The Lord of the Rings, Volume II: The Two Towers</a></td>
-<td width="33%" align="center"><a href="games/The-Magic-Candle/"><img src="games/The-Magic-Candle/Gameplay.png" alt="King Rebnard's Throne Room quest briefing with proportional English word-wrapping"><br>The Magic Candle</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/The-Magic-Candle/"><img src="games/The-Magic-Candle/Gameplay.png" alt="King Rebnard's Throne Room quest briefing with proportional English word-wrapping"><br>The Magic Candle</a></td>
 <td width="33%" align="center"><a href="games/The-Summoning/"><img src="games/The-Summoning/Dialogue.png" alt="Malachi portrait dialogue with clickable red-underlined English keywords"><br>The Summoning: Asu e no Shoukan</a></td>
 <td width="33%" align="center"><a href="games/Macross-Love-Stories/"><img src="games/Macross-Love-Stories/Battle.png" alt="Live tactical combat with hit and downed counts in English"><br>The Super Dimension Fortress Macross: Love Stories</a></td>
-<td width="33%" align="center"><a href="games/Tokyo-Twilight-Busters/"><img src="games/Tokyo-Twilight-Busters/Dialogue.png" alt="Prologue dialogue in English"><br>Tokyo Twilight Busters</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Tokyo-Twilight-Busters/"><img src="games/Tokyo-Twilight-Busters/Dialogue.png" alt="Prologue dialogue in English"><br>Tokyo Twilight Busters</a></td>
 <td width="33%" align="center"><a href="games/Totsugeki-Mix/"><img src="games/Totsugeki-Mix/Gameplay.png" alt="Menu, player selection and first stage in English"><br>Totsugeki! Mix</a></td>
 <td width="33%" align="center"><a href="games/Tunnels-and-Trolls/"><img src="games/Tunnels-and-Trolls/Dialogue.png" alt="City of Gull encounter and party HUD in English"><br>Tunnels &amp; Trolls: Crusaders of Khazan</a></td>
-<td width="33%" align="center"><a href="games/Ultima-Underworld-II/"><img src="games/Ultima-Underworld-II/Dialogue.png" alt="Conversation with Lord British in Castle Britannia in English"><br>Ultima Underworld II: Labyrinth of Worlds</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Ultima-Underworld-II/"><img src="games/Ultima-Underworld-II/Dialogue.png" alt="Conversation with Lord British in Castle Britannia in English"><br>Ultima Underworld II: Labyrinth of Worlds</a></td>
 <td width="33%" align="center"><a href="games/Ultima-Underworld/"><img src="games/Ultima-Underworld/Dialogue.png" alt="NPC conversation with Bragit with space-aware English word wrapping"><br>Ultima Underworld: The Stygian Abyss</a></td>
 <td width="33%" align="center"><a href="games/Ultima-VIII-Pagan/"><img src="games/Ultima-VIII-Pagan/Dialogue.png" alt="Conversation with Devon on Tenebrae dock in restored proportional medieval font"><br>Ultima VIII: Pagan</a></td>
-<td width="33%" align="center"><a href="games/Ultra-Sakusen/"><img src="games/Ultra-Sakusen/Briefing.png" alt="Episode 1 mission briefing and command panel in English"><br>Ultra Sakusen: Katokutai Shutsugeki Seyo!</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Ultra-Sakusen/"><img src="games/Ultra-Sakusen/Briefing.png" alt="Episode 1 mission briefing and command panel in English"><br>Ultra Sakusen: Katokutai Shutsugeki Seyo!</a></td>
 <td width="33%" align="center"><a href="games/Umanari-1-Furlong-Theater-2/"><img src="games/Umanari-1-Furlong-Theater-2/RacingPaper.png" alt="Aligned 9-column Racing Paper in English"><br>Umanari 1 Furlong Theater 2</a></td>
 <td width="33%" align="center"><a href="games/Vain-Dream-II/"><img src="games/Vain-Dream-II/Gameplay.png" alt="Dialogue in English"><br>Vain Dream II</a></td>
-<td width="33%" align="center"><a href="games/Veil-of-Darkness/"><img src="games/Veil-of-Darkness/Dialogue.png" alt="Kiril portrait dialogue with clickable red-underlined English keywords"><br>Veil of Darkness: Norowareta Yogen</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Veil-of-Darkness/"><img src="games/Veil-of-Darkness/Dialogue.png" alt="Kiril portrait dialogue with clickable red-underlined English keywords"><br>Veil of Darkness: Norowareta Yogen</a></td>
 <td width="33%" align="center"><a href="games/Vette/"><img src="games/Vette/Garage.png" alt="Corvette ZR1 garage data board in English"><br>Vette!: San Francisco City Race</a></td>
 <td width="33%" align="center"><a href="games/War-in-the-South-Pacific/"><img src="games/War-in-the-South-Pacific/Map.png" alt="Strategic South Pacific map with English menus and task forces"><br>War in the South Pacific: Clash! Japanese &amp; U.S. Task Forces</a></td>
-<td width="33%" align="center"><a href="games/Wing-Commander-Armada/"><img src="games/Wing-Commander-Armada/Combat.png" alt="Live 256-color cockpit dogfight against a Kilrathi Dralthi"><br>Wing Commander: Armada</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Wing-Commander-Armada/"><img src="games/Wing-Commander-Armada/Combat.png" alt="Live 256-color cockpit dogfight against a Kilrathi Dralthi"><br>Wing Commander: Armada</a></td>
 <td width="33%" align="center"><a href="games/Winning-Post-2-Plus-PUK/"><img src="games/Winning-Post-2-Plus-PUK/Results.png" alt="Localized race result LED board and aligned payout table in English"><br>Winning Post 2 Plus (with Powerup Kit)</a></td>
 <td width="33%" align="center"><a href="games/Wizardry-VII/"><img src="games/Wizardry-VII/Dialogue.png" alt="Vi Domina rocket encounter with restored Sir-Tech English font"><br>Wizardry VII: Crusaders of the Dark Savant</a></td>
-<td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
 </tr>
 <tr>
+<td width="33%" align="center"><a href="games/Wolfenstein-3D/"><img src="games/Wolfenstein-3D/Options.png" alt="Options menu in English"><br>Wolfenstein 3D</a></td>
 <td width="33%" align="center"><a href="games/Wolfish-Gallop/"><img src="games/Wolfish-Gallop/Profile.png" alt="Relocated 10-line character biography in English"><br>Wolfish Gallop: Solomon no Isan</a></td>
 <td width="33%" align="center"><a href="games/Worlds-of-Ultima-The-Savage-Empire/"><img src="games/Worlds-of-Ultima-The-Savage-Empire/Dialogue.png" alt="Intanya conversation in Eodon with English keywords and centered Name button"><br>Worlds of Ultima: The Savage Empire</a></td>
 </tr>
