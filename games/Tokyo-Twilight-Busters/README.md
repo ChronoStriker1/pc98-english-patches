@@ -8,13 +8,17 @@ Japanese title: Tokyo Twilight Busters - Kindan no Ikenie Teito Jigoku-hen. Wolf
 
 ![Real-time exploration in Solitary Cell](Exploration.png)
 
-![Title screen in English](Title.png)
+![Opening scenario credits in English](Credits.png)
 
 ## What is translated
 
 - All 78 scenario scripts (`15,129` dialogue, narration, and newspaper entries), all `4,710` real-time room examination messages, all `3,198` room/hotspot labels, Tokyo district descriptions, items, skills, character profiles and biographies, scrolling prologues/interludes, all 7 ending epilogues (converted to an upward horizontal English scroller), and the staff roll.
 - Native half-width 8x16 ASCII rendering with lookahead word-boundary wrapping, plus expanded room-message buffers and paragraph-aligned seeking in `RTM.BIN` for scripts past 64 KiB.
-- 68 UI and cinema graphics: title subtitle ribbon (`-- Forbidden Sacrifice: Hell in the Capital --`), opening staff and character intro cards, all 13 chapter title cards, watch weather badges, map pin, `ITEM STORAGE`, Game Over poem, and closing producer card.
+- 92 UI and cinema graphics: title subtitle ribbon (`-- Forbidden Sacrifice: Hell in the Capital --`), opening staff and character intro cards, all 13 chapter title cards, watch weather badges, map pin, `ITEM STORAGE`, Game Over poem, and closing producer card.
+
+## Opening credits in v3
+
+Let the opening play without clicking. The Planning, Scenario, Code and Art cards now show all six staff names in English. The red tiles carry initials. Follow the ivory name blocks in the order they appear, including right to left around the lower-right corner. The lettering keeps the original height and follows the original path around each illustration.
 
 ## Good to know
 
@@ -26,10 +30,13 @@ Japanese title: Tokyo Twilight Busters - Kindan no Ikenie Teito Jigoku-hen. Wolf
 
 Chapters 1–10 beyond the Prologue, the Tokyo overworld map, live combat, endings, and MIDI module output were not tested in live play. Testing was done in the NP2kai emulator and on a PC-9821Cu10.
 
-- Checked in NP2kai: startup MIDI prompt, disclaimer, opening staff and character intro cards, title screen, Startup Menu, Prologue scrolling narration, dialogue wrapping, `-- Prologue --` card, `Solitary Cell` exploration and object examination, Yuki Kusanagi Status & Biography, System Menu, Save Slot I, Quit to `A:\TBS>`, cold-reboot `LOAD Game` Slot I restoring exact room state, and FM/PCM audio parity.
-- Checked on a PC-9821Cu10 (using the exact files of the released HDI): booted through the opening into the Prologue, saved to Slot I, returned cleanly to the launcher, rebooted across a full reset, and reloaded Slot I back to the saved scene.
+- In v3, all four cards were checked in NP2kai and on a PC-9821Cu10. The emulator also passed the transition to the character introduction. Only the opening graphics changed from v1.
+- Checked in NP2kai with v1: startup MIDI prompt, disclaimer, opening staff and character intro cards, title screen, Startup Menu, Prologue scrolling narration, dialogue wrapping, `-- Prologue --` card, `Solitary Cell` exploration and object examination, Yuki Kusanagi Status & Biography, System Menu, Save Slot I, Quit to `A:\TBS>`, cold-reboot `LOAD Game` Slot I restoring exact room state, and FM/PCM audio parity.
+- Checked on a PC-9821Cu10 with v1: booted through the opening into the Prologue, saved to Slot I, returned cleanly to the launcher, rebooted across a full reset, and reloaded Slot I back to the saved scene.
 
 ## Apply the patch
+
+Keep your played disk for its saves. Apply this patch to a fresh copy of the original Japanese disk.
 
 1. Start with an untouched copy of `Tokyo Twilight Busters.hdi` from `Tokyo Twilight Busters [HD].zip`.
 2. Check that its SHA-256 matches the original below.
@@ -39,5 +46,5 @@ Chapters 1–10 beyond the Prologue, the Tokyo overworld map, live combat, endin
 | File | SHA-256 |
 |---|---|
 | Original (20,955,136 bytes) | `fc852c938d47518476ab6c8557d5709ab70e0cad07668c4cdd7957b42fd592e4` |
-| English v1 | `255acbd38b256c87cd16abce5b76cfc93357465bdda6ca7723b7b42fade2392b` |
-| Patch | `f00fb5cfa6fabb70bcc19f936ea5837ce0c69729f6d45bcbf0621f075e2fb93c` |
+| English v3 | `4d1fe093efdea4e9650c82307895afd8587fbead5ce34b42414769593cbece9f` |
+| Patch | `08baf338cecd9edf7cd8e617f6e9be19c555c14b8fbc699d4d37630fa3133bcc` |
